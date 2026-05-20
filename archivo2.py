@@ -2,6 +2,7 @@ import tkinter as tk
 
 def saludar():
     print("hola mundo")
+    print("adios mundo")
 
 ventana = tk.Tk()
 ventana.title("saludo")
